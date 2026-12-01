@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#211832">
+<title>December, With You — For Ashi 💜</title>
+<style>
+:root{--night:#17152b;--plum:#332346;--lilac:#e8c8f5;--pink:#f6dce9;--gold:#f5dfb5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:#fff;font-family:Georgia,'Times New Roman',serif;
+ background:radial-gradient(ellipse at top,#59416b 0,#30233f 42%,#141326 100%);overflow-x:hidden}
+button{font:inherit}
+.snow{position:fixed;top:-24px;z-index:10;pointer-events:none;color:#fff;text-shadow:0 0 10px #fff;
+ animation:drift linear forwards}
+@keyframes drift{to{transform:translate(35px,110vh) rotate(360deg);opacity:.15}}
+.screen{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:34px 16px 50px}
+.hidden{display:none!important}
+.shell{width:min(100%,760px);margin:auto;text-align:center}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#e8d3f0;margin-bottom:14px}
+h1{font-size:clamp(36px,8vw,64px);line-height:1.08;margin:0 0 16px;color:#fff0ff;text-shadow:0 0 24px #d7a9ed88}
+h2{font-size:clamp(23px,5vw,34px);color:#f4dffb;margin:0 0 14px}
+h3{font-size:20px;color:#f7dfed;margin:0 0 10px}
+p{font-size:clamp(15px,3.4vw,18px);line-height:1.85;color:#fff4fa;margin:10px 0}
+.muted{font:13px/1.7 Arial,sans-serif;color:#e3cfe9}
+.panel{padding:clamp(22px,5vw,42px);border:1px solid #e9ccf2a8;border-radius:28px;
+ background:linear-gradient(145deg,#ffffff1b,#ffffff09);box-shadow:0 20px 65px #08061688,inset 0 0 30px #ffffff08;
+ backdrop-filter:blur(12px)}
+.hero-img{width:min(100%,430px);max-height:480px;object-fit:cover;border-radius:23px;border:2px solid #f1d8f4;
+ box-shadow:0 12px 38px #08061688;margin:12px auto 20px;display:block}
+.bouquet-img{width:min(100%,430px);max-height:390px;object-fit:contain;border-radius:22px;background:#fff;
+ margin:18px auto;display:block;box-shadow:0 10px 30px #09061766}
+.btn{border:1px solid #f6dff9aa;border-radius:999px;padding:13px 21px;margin:8px 5px;
+ color:#2d1c3b;background:linear-gradient(120deg,#f7dff0,#d7b5f1);font-weight:bold;cursor:pointer;
+ box-shadow:0 7px 22px #09061755;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn.ghost{background:#ffffff12;color:#fff0ff}
+.btn:focus-visible,.day:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.flower{font-size:43px;margin:13px}
+.kitty{font-size:55px;margin:10px}
+.rule{height:1px;background:#e9cef366;margin:22px 0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:22px 0}
+.day{min-height:63px;border:1px solid #ead0f188;border-radius:15px;background:#ffffff10;color:white;
+ display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;cursor:pointer;font-weight:bold}
+.day small{font:10px Arial,sans-serif;color:#e8d9ef}
+.day.done{background:linear-gradient(145deg,#c99bdf,#a77fc5);color:#24152f;border-color:#f3ddff}
+.day.done .num{text-decoration:line-through;text-decoration-thickness:2px}
+.day.locked{opacity:.65}
+.status{min-height:24px;font:13px Arial,sans-serif;color:#f4d9f2;margin:8px 0}
+.message{min-height:170px;border:1px solid #e9cef377;border-radius:22px;background:#ffffff0d;padding:22px 18px;
+ display:flex;flex-direction:column;justify-content:center;align-items:center}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin-top:18px}
+.video-box{width:min(100%,440px);margin:20px auto;border:1px solid #f0d5f6;border-radius:22px;overflow:hidden;background:#05040b}
+video{width:100%;max-height:72vh;display:block;background:#05040b}
+.heart{font-size:28px;animation:beat 1.2s infinite;display:inline-block}
+@keyframes beat{50%{transform:scale(1.22)}}
+.letter{text-align:left;white-space:pre-line}
+.signature{text-align:center;color:#f6dcfa;font-size:21px;margin-top:24px}
+.footer{font:11px Arial,sans-serif;letter-spacing:.7px;color:#ddc7e8;margin-top:22px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(7,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div id="snowLayer"></div>
+
+<section class="screen" id="welcome"><div class="shell">
+ <div class="eyebrow">December 1 — a little story for you</div>
+ <div class="flower">❄️ 🪻 ❄️</div>
+ <h1>Hello, December</h1>
+ <div class="panel">
+  <img class="hero-img" src="cats-first-page.jpg" alt="Two adorable kittens dressed in matching costumes">
+  <h2>For My Little Lily, Ashi 💜</h2>
+  <p>A new month is here, and I wanted to welcome it with something made especially for you.</p>
+  <p>Thirty-one little dates, tiny surprises, warm promises, and a whole lot of affection tucked into one winter story.</p>
+  <div class="flower">🐾 💜 🐾</div>
+  <button class="btn" onclick="showPage('calendar')">Come into our December ❄️</button>
+ </div>
+ <div class="footer">A little winter world, made by uv</div>
+</div></section>
+
+<section class="screen hidden" id="calendar"><div class="shell">
+ <div class="eyebrow">One day at a time, my love</div><h1>Our December Calendar</h1>
+ <div class="panel">
+  <h2>Cross today's little heart 💜</h2>
+  <p>Only today's date can be crossed. Each new day will unlock its own little surprise. The days you've already crossed will stay crossed on this device.</p>
+  <div class="grid" id="calendarGrid"></div>
+  <div class="status" id="calendarStatus" aria-live="polite"></div>
+  <div class="message" id="dayMessage"><div class="flower">💌</div><h3>Your first surprise is waiting</h3><p>Tap December 1 to open today's promise.</p></div>
+  <div class="nav">
+   <button class="btn ghost" onclick="showPage('videoPage')">Our winter video 🎞️</button>
+   <button class="btn ghost" onclick="showPage('usPage')">A little page about us 🐱</button>
+   <button class="btn" onclick="showPage('letterPage')">A letter for you 💌</button>
+  </div>
+ </div><div class="footer">Come back tomorrow for the next little date ✨</div>
+</div></section>
+
+<section class="screen hidden" id="videoPage"><div class="shell">
+ <div class="eyebrow">A little winter pause</div><h1>Stay a Little Longer ❄️</h1>
+ <div class="panel">
+  <div class="flower">🌙</div><h2>A tiny moment for my lily</h2>
+  <p>I wanted this little video to have a place in our December story. Take a cozy moment and enjoy it.</p>
+  <div class="video-box"><video controls playsinline preload="metadata"><source src="winter-video.mp4" type="video/mp4">Your browser does not support this video.</video></div>
+  <p class="muted">Press play to watch. The video's own audio will play when enabled.</p>
+  <div class="rule"></div>
+  <p>Imagine soft winter lights, a quiet evening, and someone wishing they could make you smile right now. 💜</p>
+  <button class="btn" onclick="showPage('usPage')">Next: our little world 🐾</button>
+  <button class="btn ghost" onclick="showPage('calendar')">Back to calendar</button>
+ </div>
+</div></section>
+
+<section class="screen hidden" id="usPage"><div class="shell">
+ <div class="eyebrow">A page for the two of us</div><h1>Us, in Our Little World 💜</h1>
+ <div class="panel">
+  <img class="bouquet-img" src="bouquet-kitty.jpg" alt="A cute white cartoon cat holding a bouquet of flowers for you">
+  <h2>A little bouquet, just for you</h2>
+  <p>Like this tiny kitty bringing flowers, I wish I could send you a little reminder every day that you are appreciated, thought of, and cared for.</p>
+  <div class="rule"></div>
+  <h2>Maybe we're a little like this…</h2>
+  <p>Two different little characters, each with their own quirks, learning each other's worlds one day at a time. I don't need us to be perfect. I want us to be honest, gentle, silly, patient, and always willing to understand one another.</p>
+  <p>I hope we keep making memories that feel like our own little story — full of laughter, random conversations, tiny traditions, and the comfort of being ourselves.</p>
+  <div class="heart">💗</div>
+  <button class="btn" onclick="showPage('letterPage')">Read my letter to you 💌</button>
+  <button class="btn ghost" onclick="showPage('calendar')">Back to December</button>
+ </div>
+</div></section>
+
+<section class="screen hidden" id="letterPage"><div class="shell">
+ <div class="eyebrow">A letter from me to you</div><h1>To My Little Lily</h1>
+ <div class="panel">
+  <div class="flower">🪻🤍🪻</div>
+  <h2>Dear Ashi,</h2>
+  <p class="letter">If our story were a little winter book, I think I would keep turning its pages just to discover all the small moments still waiting for us.
+
+I don't believe two people have to be exactly alike to make something beautiful. Maybe what matters is choosing to understand each other, making room for each other's differences, and finding joy in the little things.
+
+I love the way your personality makes our conversations feel like yours and yours alone — your jokes, your expressions, your random thoughts, your strong opinions, and all the little details I keep wanting to remember.
+
+I can't promise that I will always know the perfect thing to say. But I can promise to keep listening, to be honest with you, to respect your space, and to put effort into understanding you better.
+
+I hope we keep choosing kindness when things get difficult, laughter when the moment is silly, and patience when we need it. I hope we keep growing as ourselves, without asking the other to become someone they're not.
+
+Maybe being made for each other isn't about being flawless or having a fairytale every day. Maybe it's about two people who keep choosing to care, learn, and build something lovely together.
+
+So here's my little December wish: may we collect more memories, more silly moments, more honest talks, and more reasons to smile.
+
+You are my favourite little lily in this winter story. 💜</p>
+  <div class="signature">With warmth, always,<br>Your uv 💜</div>
+  <div class="nav">
+   <button class="btn ghost" onclick="showPage('usPage')">Back to our page</button>
+   <button class="btn" onclick="showPage('calendar')">Return to our December ❄️</button>
+  </div>
+ </div>
+</div></section>
+
+<script>
+const YEAR=2026, MONTH=11; // December; JavaScript months start at zero
+const notes=[
+["December 1 — A New Beginning 💜","Dear Ashi, a new month has begun! I hope December brings you beautiful memories, peaceful moments and countless reasons to smile. And I hope I get to be a little part of those smiles."],
+["December 2 — My Promise","I promise to listen to you, even when you have a hundred little stories to tell. Your words and your feelings matter to me."],
+["December 3 — Your Smile","If I could save one little moment from every day, it would be a moment when you smile without even realising how beautiful it is."],
+["December 4 — Be Yourself","I never want you to change your personality to become someone else for me. I like the girl you already are."],
+["December 5 — Your Little Details","I love learning the little things about you: your favourite things, your habits, your expressions, and all those tiny details that make you YOU."],
+["December 6 — A Warm Hug","If December ever feels too cold or life feels too heavy, imagine a warm little hug waiting for you here."],
+["December 7 — My Favourite Girl","Out of all the ordinary moments in a day, talking to you can become one of my favourite ones."],
+["December 8 — No Hiding","You can share your silly thoughts, random jokes, bad days and embarrassing stories with me. You don't have to be perfect."],
+["December 9 — Your Happiness","I hope you never feel guilty for choosing your happiness. You deserve time for yourself, your dreams and all the things you enjoy."],
+["December 10 — My Little Princess","If I could give you something today, it would be a little crown made of purple lilies, because you deserve to feel special."],
+["December 11 — Your Eyes","Sometimes I wonder how a simple look from you can stay in my mind for so long. You have no idea how easily you make me smile."],
+["December 12 — A Listening Promise","I promise to try to understand before I respond. Your feelings deserve patience, not judgement."],
+["December 13 — Silly You","Please never stop being that funny, unpredictable girl. Your random jokes and silly expressions are some of my favourite things."],
+["December 14 — A Little Reminder","You don't have to achieve everything in one day. Resting is okay. Taking your time is okay. You are enough."],
+["December 15 — Halfway Through","Half of December is already here! And I still have a thousand little things I want to learn about you."],
+["December 16 — Your Dreams","I promise to cheer for your dreams, even when they seem difficult. I want to see you become everything you wish to be."],
+["December 17 — A Little Tease","Excuse me, princess! Who gave you permission to look this adorable and then act like you have done absolutely nothing? 😭💜"],
+["December 18 — Your Personality","I don't just admire how you look. I adore your personality, your confidence, your kindness and even your stubborn little moments."],
+["December 19 — A Safe Place","I hope you always feel comfortable telling me what's on your mind. You don't need to hide your difficult days."],
+["December 20 — Purple Lilies","If I were a flower, I would choose to be a purple lily, just so I could remind you of this little world we made."],
+["December 21 — Winter Evening","Imagine a quiet evening, sitting somewhere warm, watching the snow outside, drinking hot chocolate and talking about absolutely everything."],
+["December 22 — Your Laugh","I hope you laugh so much today that your cheeks start hurting. And if I can make you laugh, that's a bonus for me."],
+["December 23 — Little Efforts","I promise not to let my care exist only in words. I want to show it through little actions, patience and consistency."],
+["December 24 — Christmas Eve","Tonight, I wish for your heart to feel peaceful, your mind to feel lighter and your dreams to feel closer."],
+["December 25 — Christmas Gift 🎄","If I could wrap one gift for you, it would be a box filled with happiness, confidence, peaceful days and endless reasons to smile."],
+["December 26 — My Favourite Story","If December were a storybook, I would keep a special chapter for all the little moments that made me smile because of you."],
+["December 27 — Through Every Season","Winter, spring, summer or autumn, I hope I keep finding new reasons to appreciate you in every season."],
+["December 28 — You Matter","Even on days when you don't feel pretty, confident or strong, please remember that your worth never depends on how you feel about yourself that day."],
+["December 29 — My Effort","I cannot promise to know everything about making you happy, but I can promise to keep learning, improving and trying."],
+["December 30 — Almost Goodbye","Only one day left in December. I hope you carry its happy little memories with you into the new year."],
+["December 31 — One Last Promise 💜","My little lily, thank you for being part of this December. My final promise is to keep appreciating you, respecting you, listening to you and making efforts to bring little happiness into your days. Here's to more memories, more laughter and another beautiful chapter."]
+];
+const key='ashi-december-2026-crossed';
+function getCrossed(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return []}}
+function saveCrossed(a){try{localStorage.setItem(key,JSON.stringify(a))}catch(e){}}
+function todayNumber(){
+ const now=new Date();
+ if(now.getFullYear()!==YEAR || now.getMonth()!==MONTH) return 0;
+ return now.getDate();
+}
+function buildCalendar(){
+ const grid=document.getElementById('calendarGrid');grid.innerHTML='';
+ const today=todayNumber(), crossed=getCrossed();
+ notes.forEach((n,i)=>{
+  const day=i+1, b=document.createElement('button');
+  b.className='day'+(crossed.includes(day)?' done':'')+(day>today?' locked':'');
+  b.innerHTML='<span class="num">'+day+'</span><small>'+(crossed.includes(day)?'✓ crossed':day===today?'OPEN TODAY':'🔒')+'</small>';
+  b.setAttribute('aria-label','December '+day+(crossed.includes(day)?', crossed':day===today?', available':', locked'));
+  b.onclick=()=>openDay(day);
+  grid.appendChild(b);
+ });
+ const status=document.getElementById('calendarStatus');
+ if(today===0) status.textContent='This calendar is made for December 2026. Open it during December to unlock each date.';
+ else status.textContent='Today is December '+today+'. Only today’s date can be crossed, my love. 💜';
+}
+function openDay(day){
+ const today=todayNumber(), crossed=getCrossed(), box=document.getElementById('dayMessage');
+ if(day>today || today===0){
+  const label=today===0?'December 2026':(today===1?'1st':today===2?'2nd':today===3?'3rd':today+'th')+' Dec';
+  document.getElementById('calendarStatus').textContent='You can only cross '+label+', my love, today. 💜';
+  box.innerHTML='<div class="flower">🔒💜</div><h3>Not just yet, my love</h3><p>One little day at a time. Come back when this date arrives, and your next surprise will be waiting.</p>';
+  return;
+ }
+ if(day<today && !crossed.includes(day)){
+  document.getElementById('calendarStatus').textContent='That day has passed, my love. Today’s date is the one to cross. 💜';
+  box.innerHTML='<div class="flower">🕊️</div><h3>A little day has passed</h3><p>Let's open today’s surprise instead, my love.</p>';
+  return;
+ }
+ if(!crossed.includes(day)){crossed.push(day);saveCrossed(crossed)}
+ buildCalendar();
+ const item=notes[day-1];
+ box.innerHTML='<div class="flower">💌</div><h3>'+item[0]+'</h3><p>'+item[1]+'</p><div class="flower">🪻💜</div><p class="muted">Day '+day+' of our December story is crossed. See you for the next one.</p>';
+ document.getElementById('calendarStatus').textContent='You crossed December '+day+'. A little memory saved on this device. 💜';
+}
+function showPage(id){
+ document.querySelectorAll('.screen').forEach(s=>s.classList.add('hidden'));
+ document.getElementById(id).classList.remove('hidden');
+ if(id==='calendar')buildCalendar();
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function snow(){
+ const s=document.createElement('span');s.className='snow';
+ s.textContent=['❄','❅','✧','❆'][Math.floor(Math.random()*4)];
+ s.style.left=Math.random()*100+'vw';s.style.fontSize=(10+Math.random()*17)+'px';
+ s.style.animationDuration=(6+Math.random()*8)+'s';document.body.appendChild(s);
+ setTimeout(()=>s.remove(),15000);
+}
+setInterval(snow,260);buildCalendar();
+</script>
+</body></html>
